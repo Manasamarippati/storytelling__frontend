@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">storytelling</string>
+
+    <!-- My Library Screen -->
+    <string name="my_library">My Library</string>
+    <string name="your_stories">Your Stories</string>
+    <string name="dragon_adventure">Dragon Adventure</string>
+    <string name="dragon_adventure_date">2 days ago</string>
+    <string name="dragon_adventure_duration">0:30</string>
+    <string name="space_journey">Space Journey</string>
+    <string name="space_journey_date">1 week ago</string>
+    <string name="space_journey_duration">0:45</string>
+    <string name="underwater_world">Underwater World</string>
+    <string name="underwater_world_date">2 weeks ago</string>
+    <string name="underwater_world_duration">1:15</string>
+    <string name="forest_friends">Forest Friends</string>
+    <string name="forest_friends_date">3 weeks ago</string>
+    <string name="forest_friends_duration">0:50</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_screen_text">Sketch To Story Telling With Voice Over</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_draw_title">Draw &amp; Upload</string>
+    <string name="onboarding_draw_subtitle">Upload or draw your sketches easily.</string>
+    <string name="next_button">Next</string>
+    <string name="onboarding_story_creation_title">AI Story Creation</string>
+    <string name="onboarding_story_creation_subtitle">AI converts your sketch into animated story scenes.</string>
+
+    <!-- Upload Screen -->
+    <string name="upload_sketch_title">Upload Sketch</string>
+    <string name="upload_sketch_subtitle">Upload your sketch</string>
+    <string name="upload_sketch_hint">Drag &amp; drop your JPG/PNG file here, or click to browse</string>
+    <string name="browse_files_button">Browse Files</string>
+
+    <!-- Preview Screen -->
+    <string name="preview_animated_story_title">Preview Animated Story</string>
+    <string name="speed_normal">Speed: Normal</string>
+    <string name="dummy_time">0:00 / 0:30</string>
+    <string name="add_voice_narration">Add Voice Narration</string>
+    <string name="options">Options</string>
+    <string name="background_music">Background Music</string>
+    <string name="motion_speed">Motion Speed</string>
+    <string name="background_style">Background Style</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="email_label">Email</string>
+    <string name="email_hint">your@email.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">••••••••</string>
+    <string name="login_button">Login</string>
+    <string name="or_text">or</string>
+    <string name="google_button">Continue with Google</string>
+    <string name="no_account_text">Don\'t have an account?</string>
+    <string name="signup_text">Sign up</string>
+
+    <!-- Community Gallery Screen -->
+    <string name="community_gallery_title">Community Gallery</string>
+    <string name="chip_all_stories">All Stories</string>
+    <string name="chip_featured">Featured</string>
+    <string name="chip_most_liked">Most Liked</string>
+    <string name="chip_new">New</string>
+    <string name="story_space_explorer">Space Explorer</string>
+    <string name="author_emma_k">Emma K.</string>
+    <string name="story_magical_forest">Magical Forest</string>
+    <string name="author_michael_t">Michael T.</string>
+    <string name="story_ocean_adventure">Ocean Adventure</string>
+    <string name="author_sophia_l">Sophia L.</string>
+    
+    <!-- Story Sketch Screen -->
+    <string name="story_sketch_title">Create Your Story Sketch</string>
+    <string name="generate_story_button">Generate Story</string>
+
+    <!-- Creating Story Screen -->
+    <string name="creating_story_title">Creating your animated story</string>
+    <string name="creating_story_subtitle">Analyzing your sketch...</string>
+    <string name="creating_story_generating_scenes">Generating scenes...</string>
+    <string name="creating_story_adding_moral">Adding a moral to the story...</string>
+    <string name="creating_story_rendering_video">Rendering final video...</string>
+    <string name="creating_story_done">Done!</string>
+
+    <!-- Storyboard Screen -->
+    <string name="storyboard_scene_1">Once upon a time, in a land filled with sunshine, a happy little stick figure and their best friend, a joyful dog, decided to go on an adventure.</string>
+    <string name="storyboard_scene_2">They walked past a giant, ancient tree that seemed to wave its branches in greeting. The tree had seen many seasons and was happy to see the two friends exploring together.</string>
+    <string name="storyboard_scene_3">As the sun began to set, they returned to their cozy little house, tired but happy. They learned that the best adventures are the ones you share with a good friend. The end.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings &amp; Profile</string>
+    <string name="user_name">Alex Johnson</string>
+    <string name="user_email">alex@example.com</string>
+    <string name="user_stats">12 followers   4 stories</string>
+    <string name="appearance_title">Appearance</string>
+    <string name="dark_mode_label">Dark Mode</string>
+    <string name="preferences_title">Preferences</string>
+    <string name="language_label">Language</string>
+    <string name="language_value">English</string>
+    <string name="voice_packs_label">Voice Packs</string>
+    <string name="voice_packs_value">3 installed</string>
+    <string name="privacy_label">Privacy</string>
+
+    <string-array name="languages">
+        <item>English</item>
+        <item>Hindi</item>
+        <item>Telugu</item>
+    </string-array>
+
+</resources>

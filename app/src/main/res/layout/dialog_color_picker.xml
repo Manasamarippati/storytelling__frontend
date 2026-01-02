@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:columnCount="4"
+    android:padding="16dp">
+
+    <View
+        android:id="@+id/dialogColorBlack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_black" />
+
+    <View
+        android:id="@+id/dialogColorRed"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_red" />
+
+    <View
+        android:id="@+id/dialogColorGreen"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_green" />
+
+    <View
+        android:id="@+id/dialogColorYellow"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_yellow" />
+
+    <View
+        android:id="@+id/dialogColorPurple"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_purple" />
+
+    <View
+        android:id="@+id/dialogColorPink"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_pink" />
+
+    <View
+        android:id="@+id/dialogColorOrange"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_orange" />
+
+    <View
+        android:id="@+id/dialogColorLightBlue"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_light_blue" />
+
+    <View
+        android:id="@+id/dialogColorDarkGreen"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_dark_green" />
+
+    <View
+        android:id="@+id/dialogColorTeal"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_teal" />
+
+    <View
+        android:id="@+id/dialogColorBrown"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/circle_brown" />
+
+</GridLayout>
